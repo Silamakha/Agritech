@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card" style="border-top: 8px solid {{ soil_color }};">
+
+<h2>🌍 {{ prediction.replace("_", " ") }}</h2>
+
+<p><strong>Région :</strong> {{ region }}</p>
+
+<p><strong>Classification sénégalaise :</strong> {{ correspondance }}</p>
+
+<p><strong>Description :</strong><br>
+{{ soil_description }}</p>
+
+<p><strong>Besoins en eau :</strong> {{ water_need }}</p>
+
+<p><strong>Confiance IA :</strong> 
+<span class="badge">{{ confidence }}%</span></p>
+
+</div>
+
+<div class="card">
+<h3>🌦 Météo & Prévision</h3>
+<p>Région : {{ region }}</p>
+<p>Température actuelle : {{ weather.temperature }}°C</p>
+<p>Humidité : {{ weather.humidity }}%</p>
+<p>Prévision 5 jours (moyenne) : {{ forecast_temp }}°C</p>
+<p>Saison : {{ season }}</p>
+</div>
+
+<div class="card">
+
+<h3>🌾 Cultures recommandées (Score dynamique)</h3>
+
+{% for crop in crops %}
+
+<p><strong>{{ crop.name }}</strong></p>
+
+<div class="progress-container">
+    <div class="progress-bar"
+         style="width: {{ crop.score }}%; background-color: {{ soil_color }};">
+        {{ crop.score }}%
+    </div>
+</div>
+
+{% endfor %}
+
+</div>
+
+<div class="card">
+
+<h3>🧠 Analyse visuelle IA (Grad-CAM)</h3>
+<img src="/{{ gradcam_path }}" width="400">
+
+</div>
+
+<div class="card">
+
+<h3>📚 Sources scientifiques</h3>
+<ul>
+    {% for src in sources %}
+        <li>{{ src }}</li>
+    {% endfor %}
+</ul>
+
+</div>
+
+<a href="/" class="btn">🔄 Nouvelle analyse</a>
+
+{% endblock %}

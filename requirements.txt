@@ -1,0 +1,24 @@
+# Core Deep Learning
+torch
+torchvision
+torchaudio
+# Data science & metrics
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+# Image processing
+Pillow
+opencv-python
+imagehash
+# Web API & interface
+flask
+gunicorn
+# Telegram notifications
+python-telegram-bot
+# Utilities
+tqdm
+python-dotenv
+# Filtrage CLIP
+open_clip_torch

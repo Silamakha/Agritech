@@ -1,0 +1,51 @@
+{
+  "Alluvial_Soil": {
+    "correspondance_senegalaise": "Sols alluviaux hydromorphes (Fluvisols, Gleysols)",
+    "description": "Sols fertiles des vallées et deltas (fleuve Sénégal, Niayes), texture équilibrée, bonne profondeur.",
+    "suitable_crops": ["Riz", "Maïs", "Sorgho", "Légumes maraîchers"],
+    "water_requirement": "Élevée (irrigation recommandée)",
+    "sources": ["FAO 1994: aptes riz bas-fonds et maraîchage", "INP 2016"]
+  },
+  "Arid_Soil": {
+    "correspondance_senegalaise": "Sols bruns-rouges subarides (Régosols aréniques)",
+    "description": "Sols sableux secs du Nord Sénégal, faible rétention d'eau.",
+    "suitable_crops": ["Mil", "Sorgho", "Niébé"],
+    "water_requirement": "Faible (pluviales résistantes)",
+    "sources": ["FAO 1994: 14% du territoire, cultures sahéliennes"]
+  },
+  "Black_Soil": {
+    "correspondance_senegalaise": "Vertisols (rares, zones argileuses)",
+    "description": "Sols argileux fissurés, bonne rétention, limités au Sénégal.",
+    "suitable_crops": ["Coton", "Sorgho", "Maïs"],
+    "water_requirement": "Modérée",
+    "sources": ["INP 2013: vertisols en vallées"]
+  },
+  "Laterite_Soil": {
+    "correspondance_senegalaise": "Sols gravillonnaires ferrugineux (cuirasses)",
+    "description": "Sols riches en fer/aluminium, conglomératiques (Thiès, plateaux).",
+    "suitable_crops": ["Anacardier (cajou)", "Arachide", "Mil"],
+    "water_requirement": "Modérée",
+    "sources": ["FAO 1994: sols minéraux bruts de cuirasse (11-12%)", "Casamance cajou"]
+  },
+  "Mountain_Soil": {
+    "correspondance_senegalaise": "Sols minéraux bruts sur cuirasse (Leptosols)",
+    "description": "Sols peu évolués, rocheux des collines et plateaux (Est, Bassari).",
+    "suitable_crops": ["Mil", "Patate douce", "Fruits locaux"],
+    "water_requirement": "Modérée (bien drainés)",
+    "sources": ["FAO 1994: 2-8% sur schiste/grès"]
+  },
+  "Red_Soil": {
+    "correspondance_senegalaise": "Sols ferrugineux tropicaux lessivés (Lixisols), rouges",
+    "description": "Sols rouges riches en fer, modérément fertiles (centre, bassin arachidier).",
+    "suitable_crops": ["Arachide", "Mil", "Maïs", "Sorgho"],
+    "water_requirement": "Modérée",
+    "sources": ["FAO 1994: 17-20% ferrugineux lessivés", "Rotation standard"]
+  },
+  "Yellow_Soil": {
+    "correspondance_senegalaise": "Sols ferrugineux tropicaux faiblement lessivés (beiges)",
+    "description": "Sols sableux jaunâtres, moins lessivés (ouest, Continental Terminal).",
+    "suitable_crops": ["Riz pluvial", "Maïs", "Patate douce"],
+    "water_requirement": "Élevée",
+    "sources": ["FAO 1994: ferrugineux peu lessivés sur sable (20%)"]
+  }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Soil AI Agritech</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<script>
+function getLocationAndSubmit() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(function(position) {
+
+            document.getElementById("lat").value = position.coords.latitude;
+            document.getElementById("lon").value = position.coords.longitude;
+
+        });
+    }
+}
+
+window.onload = getLocationAndSubmit;
+</script>
+<body>
+
+<header>
+    <h1>🌍 Soil AI – Recommandation Agricole</h1>
+    <a href="/">Accueil</a>
+</header>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <p>Projet IA Agricole – Sénégal</p>
+</footer>
+
+</body>
+</html>

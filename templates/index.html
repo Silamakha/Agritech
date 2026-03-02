@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Analyse du sol par IA 🌱</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="image" required>
+
+    <input type="hidden" name="lat" id="lat">
+    <input type="hidden" name="lon" id="lon">
+
+    <button type="submit">Analyser</button>
+</form>
+
+<script>
+navigator.geolocation.getCurrentPosition(function(position) {
+    document.getElementById("lat").value = position.coords.latitude;
+    document.getElementById("lon").value = position.coords.longitude;
+});
+</script>
+
+{% endblock %}
