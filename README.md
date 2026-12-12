@@ -31,7 +31,7 @@ python -m venv venv
 
 Activation:
 venv\Scripts\activate    sous windows
-venv\Scripts\activate    sous Linux / Mac
+venv/bin/activate    sous Mac
 
 3. Installer les dépendances
 pip install -r requirements.txt
@@ -44,3 +44,4 @@ TELEGRAM_CHAT_ID=your_chat_id
 
 5. Lancer l’application
 python app.py
+
